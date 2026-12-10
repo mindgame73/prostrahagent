@@ -19,6 +19,11 @@
   <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css?v=20">
+  <style>
+    /* Форма расчёта сразу под заголовком, пояснения ниже */
+    .page-hero .page-hero__title { margin-bottom: 14px; }
+    .page-hero .widget-box + .page-hero__lead { margin-top: 22px; }
+  </style>
 </head>
 <body class="product-page">
 
@@ -58,20 +63,6 @@
   <div class="container">
     <nav class="crumbs" aria-label="Навигация"><a href="/">Главная</a><span aria-hidden="true">›</span><span>ОСАГО</span></nav>
     <h1 class="page-hero__title">ОСАГО онлайн: рассчитайте и оформите полис</h1>
-    <p class="page-hero__lead">Сравните цены страховых компаний на ОСАГО и оформите электронный полис онлайн. Он придёт на почту и действует так же, как бумажный.</p>
-    <ul class="chips"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Расчёт бесплатный</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Цены нескольких страховых сразу</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Электронный полис на e-mail</li></ul>
-    <p class="kbm-hint">Не знаете свою скидку за безаварийность? <a class="link" href="/kbm/" data-goal="kbm_from_osago">Проверьте КБМ бесплатно →</a></p>
-    <div class="assist">
-      <span class="assist__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-      <div class="assist__text">
-        <b>Не хотите разбираться сами?</b>
-        <span>Напишите нам в Telegram — личный менеджер подберёт варианты и поможет оформить полис.</span>
-      </div>
-      <a class="btn btn--tg assist__btn js-manager js-manager-always" href="https://t.me/prostrahagent" data-goal="tg_osago_manager">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.3 18.4 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.3-4.7 8.6-7.8c.4-.3-.1-.5-.6-.2L6.6 13 2 11.6c-1-.3-1-1 .2-1.5L20.1 3.2c.8-.3 1.6.2 1.4 1.1Z" fill="currentColor"/></svg>
-        Написать менеджеру
-      </a>
-    </div>
     <script>
       /* Виджет сам прокручивает страницу (сообщения "scroll": top/bottom) и делает это грубо:
          считает от высоты монитора, а не окна, и прячет поле под липкую шапку.
@@ -94,11 +85,6 @@
         }, true);
       })();
     </script>
-    <ul class="trust" aria-label="Почему это безопасно">
-      <li class="trust__item"><span class="trust__ico" aria-hidden="true">🔒</span><span><b>Платите страховой напрямую</b><small>Оплата на сайте выбранной страховой компании. Мы деньги не принимаем.</small></span></li>
-      <li class="trust__item"><span class="trust__ico" aria-hidden="true">🏦</span><span><b>Только страховые с лицензией ЦБ</b><small>Название, лицензию и правила страховщика видно в калькуляторе до оплаты.</small></span></li>
-      <li class="trust__item"><span class="trust__ico" aria-hidden="true">✅</span><span><b>Полис попадает в базу РСА</b><small>Приходит на почту, его можно проверить в <a class="link" href="https://autoins.ru/osago/novyy-poryadok-proverki-kbm-i-nalichiya-polisa-osago/" target="_blank" rel="noopener">РСА</a> или на Госуслугах.</small></span></li>
-    </ul>
     <div class="widget-box" id="policyWidget">
       <script
         type="text/javascript"
@@ -110,6 +96,25 @@
         data-secret="f5e230a4-98ab-4431-82e5-22f39bbaf79e"
       ></script>
     </div>
+    <p class="page-hero__lead">Сравните цены страховых компаний на ОСАГО и оформите электронный полис онлайн. Он придёт на почту и действует так же, как бумажный.</p>
+    <ul class="chips"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Расчёт бесплатный</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Цены нескольких страховых сразу</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Электронный полис на e-mail</li></ul>
+    <p class="kbm-hint">Не знаете свою скидку за безаварийность? <a class="link" href="/kbm/" data-goal="kbm_from_osago">Проверьте КБМ бесплатно →</a></p>
+    <div class="assist">
+      <span class="assist__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+      <div class="assist__text">
+        <b>Не хотите разбираться сами?</b>
+        <span>Напишите нам в Telegram — личный менеджер подберёт варианты и поможет оформить полис.</span>
+      </div>
+      <a class="btn btn--tg assist__btn js-manager js-manager-always" href="https://t.me/prostrahagent" data-goal="tg_osago_manager">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.3 18.4 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.3-4.7 8.6-7.8c.4-.3-.1-.5-.6-.2L6.6 13 2 11.6c-1-.3-1-1 .2-1.5L20.1 3.2c.8-.3 1.6.2 1.4 1.1Z" fill="currentColor"/></svg>
+        Написать менеджеру
+      </a>
+    </div>
+    <ul class="trust" aria-label="Почему это безопасно">
+      <li class="trust__item"><span class="trust__ico" aria-hidden="true">🔒</span><span><b>Платите страховой напрямую</b><small>Оплата на сайте выбранной страховой компании. Мы деньги не принимаем.</small></span></li>
+      <li class="trust__item"><span class="trust__ico" aria-hidden="true">🏦</span><span><b>Только страховые с лицензией ЦБ</b><small>Название, лицензию и правила страховщика видно в калькуляторе до оплаты.</small></span></li>
+      <li class="trust__item"><span class="trust__ico" aria-hidden="true">✅</span><span><b>Полис попадает в базу РСА</b><small>Приходит на почту, его можно проверить в <a class="link" href="https://autoins.ru/osago/novyy-poryadok-proverki-kbm-i-nalichiya-polisa-osago/" target="_blank" rel="noopener">РСА</a> или на Госуслугах.</small></span></li>
+    </ul>
     <p class="widget-note">Вводя данные, вы соглашаетесь, что они будут переданы ООО «МК Групп» (ИНН 7805730637) и страховым компаниям для расчёта и оформления полиса — на условиях <a class="link" href="https://inssmart.ru/policypersonald" target="_blank" rel="noopener">их политики обработки персональных данных</a>. Подробнее — в <a class="link" href="/privacy.html#widget">нашей политике</a>.</p>
     <p class="widget-note widget-note--mediator"><b>Кто оформляет полис.</b> Расчёт и оформление выполняются через онлайн-платформу ООО «МК Групп» (ИНН 7805730637) на основании её договоров со страховыми компаниями. Договор страхования вы заключаете напрямую со страховой компанией, которую выбрали при расчёте, — она выпускает полис. Владелец сайта денежные средства за полисы не принимает. Наименование страховщика, его лицензия Банка России и правила страхования доступны в калькуляторе до оплаты. При страховом случае обращайтесь в страховую компанию, указанную в полисе.</p>
   </div>
