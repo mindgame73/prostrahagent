@@ -156,6 +156,7 @@ button, input, select { font: inherit; color: inherit; }
 .hero__title .hl { z-index: 0; }
 .hero__lead { font-size: 19px; color: var(--muted); max-width: 560px; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.hero__client { margin-top: 16px; font-size: 15px; color: var(--muted); }
 .hero__choose { margin-top: 32px; font-weight: 800; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 .hero__choose + .hero__cta { margin-top: 12px; }
 .choice { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
@@ -563,7 +564,7 @@ input[type="range"]:focus-visible { box-shadow: 0 0 0 4px rgba(47, 91, 255, .25)
 .sticky-cta .btn { padding: 14px 12px; font-size: 15px; }
 .sticky-cta.show { transform: none; }
 @media (max-width: 760px) {
-  .sticky-cta { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .sticky-cta { display: grid; grid-template-columns: 1fr; gap: 10px; }
   .footer { padding-bottom: 110px; }
 }
 
