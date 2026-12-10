@@ -1,3 +1,5 @@
+# ВНИМАНИЕ (11.12.2026): после разделения основной сайт только для агентов, клиентские страницы в нём заглушки.
+# Этот скрипт собирал polis из версии до разделения (коммит 7f2d3d4). Дальше polis правим прямо в репозитории prostrah-polis.
 """Собирает клиентский сайт (полисы) для polis.prostrahagent.ru из страниц основного сайта.
 
 Запуск: python3 tools/build_polis.py <папка основного сайта> <папка клиентского сайта>
@@ -43,8 +45,8 @@ FOOT_SOCIAL = re.compile(r'\s*<span class="footer__social">.*?</span>\s*(?=</div
 
 def common(s):
     s = s.replace(MAIN + '/', POLIS + '/')
-    # навигация: без «Стать агентом»
-    s = re.sub(r'\s*<a href="/?#why">Стать агентом</a>', '', s)
+    # навигация: «Стать агентом» ведёт на основной сайт для агентов
+    s = re.sub(r'<a href="/?#why">Стать агентом</a>', '<a href="https://prostrahagent.ru/">Стать агентом</a>', s)
     # шапка: вместо канала для агентов — помощь менеджера, без кнопки Max
     s = MAX_BTN.sub('', s, count=1)
     s = HEADER_TG.sub(r'<a class="btn btn--tg btn--sm js-manager js-manager-always" href="https://t.me/prostrahagent" data-goal="tg_header">\1<span>Помощь в Telegram</span>', s)
