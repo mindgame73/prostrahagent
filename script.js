@@ -168,10 +168,10 @@
   // не показываем её поверх виджета оформления полиса
   var sticky = $("#stickyCta"), hero = $(".hero"), joinSec = $("#join"), policySec = $("#policy");
   if ("IntersectionObserver" in window && sticky) {
-    var heroVisible = true, joinVisible = false, policyVisible = false;
+    var heroVisible = !!hero, joinVisible = false, policyVisible = false;
     var upd = function () { sticky.classList.toggle("show", !heroVisible && !joinVisible && !policyVisible); };
-    new IntersectionObserver(function (e) { heroVisible = e[0].isIntersecting; upd(); }).observe(hero);
-    new IntersectionObserver(function (e) { joinVisible = e[0].isIntersecting; upd(); }, { threshold: 0.05 }).observe(joinSec);
+    if (hero) new IntersectionObserver(function (e) { heroVisible = e[0].isIntersecting; upd(); }).observe(hero);
+    if (joinSec) new IntersectionObserver(function (e) { joinVisible = e[0].isIntersecting; upd(); }, { threshold: 0.05 }).observe(joinSec);
     if (policySec) new IntersectionObserver(function (e) { policyVisible = e[0].isIntersecting; upd(); }).observe(policySec);
   }
 
